@@ -1,0 +1,1 @@
+# plugins-send-emails-with-resend
