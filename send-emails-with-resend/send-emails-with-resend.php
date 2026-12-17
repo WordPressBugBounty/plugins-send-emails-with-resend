@@ -4,7 +4,7 @@
  * Description:       Send emails using the Resend PHP SDK
  * Requires at least: 6.0.0
  * Requires PHP:      8.1
- * Version:           1.3.0
+ * Version:           1.3.1
  * Author:            CloudCatch LLC
  * Author URI:        https://cloudcatch.io
  * License:           GPL v2 or later
